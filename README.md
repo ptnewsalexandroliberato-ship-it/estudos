@@ -1,4 +1,4 @@
-# estudos
+# meus-desafios-criativos
 
 # Desafio Criativo: Simplificando Tarefas com IA 🎯
 
